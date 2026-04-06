@@ -1,4 +1,4 @@
-# Battlefield Portal - Cursed Gun Fight
+# Battlefield Portal - Gun Fight
 
 A custom game mode for **Battlefield 6 Portal** built with the Portal Modding SDK (TypeScript).
 
